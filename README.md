@@ -20,3 +20,29 @@
 - **A living stage** with a day and night cycle, rain and snow
 - **Play your way** with mouse, touch, or a controller.
 - **18 trophies** 
+
+## Credits
+
+### Mii
+The Mii in this project was created with **[Mii Creator](https://mii.nxw.pw/app)** by the nxw team. Special thanks to:
+- **Austin / kat21 ([datkat21](https://github.com/datkat21))**, lead programmer
+- **[AboodXD](https://github.com/aboood40091)**, FFL decompilation, which Mii Creator is built on
+- **[Arian (ariankordi)](https://github.com/ariankordi)**, rendering ([mii-unsecure](https://mii-unsecure.ariankordi.net), [FFL.js](https://github.com/ariankordi/FFL.js/)), shaders, and data parsing
+- **tux7k**, help with the custom renderer
+
+Mii characters are © Nintendo. Mii Creator is not affiliated with Nintendo.
+
+### Music
+Provided by [Classicals.de](https://www.classicals.de/):
+- Amazing Grace (William Walker Version)
+- Beethoven – Egmont Overture, Op. 84
+- Lili Boulanger – Cortège (Piano Version)
+- Chopin – Scherzo No. 2, Op. 31
+- Corelli – Concerti grossi, Op. 6
+- Vivaldi – "The Suspicion" (Il Sospetto), RV 199
+
+### Assets
+- Nature asset pack by [Project Rico](https://projectrico.itch.io/nature)
+
+### DD
+thank you dd
