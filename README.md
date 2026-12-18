@@ -2,11 +2,8 @@
   <img src="assets/hero.png" alt="Kick the DD" width="420">
 </p>
 
-Beat up dd simulator
 
-<p align="center">
-  <b><a href="https://github.com/therealswa/kickthedd/releases/latest">Download the latest version</a></b>
-</p>
+[![Download](assets/download.png)](https://github.com/therealswa/kickthedd/releases/latest)
 
 ## Screenshots
 
