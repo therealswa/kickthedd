@@ -7,6 +7,8 @@
 
 [![Play online](https://img.shields.io/badge/Play_Online-Play-green?style=for-the-badge&logo=googlechrome&logoColor=white)](https://therealswa.github.io/kickthedd/web/)
 
+[![Discord](https://img.shields.io/badge/Join_our_Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/d8p4DYuzNP)
+
 ## Screenshots
 
 ![Kick the DD gameplay](assets/gameplay.png)
