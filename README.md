@@ -3,7 +3,9 @@
 </p>
 
 
-[![Download](assets/download.png)](https://github.com/therealswa/kickthedd/releases/latest)
+[![Download](https://img.shields.io/badge/Download-GitHub_Releases-blue?style=for-the-badge&logo=github)](https://github.com/therealswa/kickthedd/releases/latest)
+
+[![Play online](https://img.shields.io/badge/Play_Online-Play-green?style=for-the-badge&logo=googlechrome&logoColor=white)](https://therealswa.github.io/kickthedd/web/)
 
 ## Screenshots
 
