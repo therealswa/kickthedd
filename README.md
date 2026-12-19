@@ -3,8 +3,6 @@
 </p>
 
 
-[![Download](https://img.shields.io/badge/Download-GitHub_Releases-blue?style=for-the-badge&logo=github)](https://github.com/therealswa/kickthedd/releases/latest)
-
 [![Play online](https://img.shields.io/badge/Play_Online-Play-green?style=for-the-badge&logo=googlechrome&logoColor=white)](https://therealswa.github.io/kickthedd/web/)
 
 [![Discord](https://img.shields.io/badge/Join_our_Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/d8p4DYuzNP)
